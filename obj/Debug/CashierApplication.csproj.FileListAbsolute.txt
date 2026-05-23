@@ -1,0 +1,11 @@
+C:\Users\Guanio.289257\Source\Repos\CashierApplication1\CashierApplication\obj\Debug\CashierApplication.csproj.AssemblyReference.cache
+C:\Users\Guanio.289257\Source\Repos\CashierApplication1\CashierApplication\obj\Debug\CashierApplication.frmPurchaseDiscountedItem.resources
+C:\Users\Guanio.289257\Source\Repos\CashierApplication1\CashierApplication\obj\Debug\CashierApplication.frmLoginAccount.resources
+C:\Users\Guanio.289257\Source\Repos\CashierApplication1\CashierApplication\obj\Debug\CashierApplication.Properties.Resources.resources
+C:\Users\Guanio.289257\Source\Repos\CashierApplication1\CashierApplication\obj\Debug\CashierApplication.csproj.GenerateResource.cache
+C:\Users\Guanio.289257\Source\Repos\CashierApplication1\CashierApplication\obj\Debug\CashierApplication.csproj.CoreCompileInputs.cache
+C:\Users\Guanio.289257\Source\Repos\CashierApplication1\CashierApplication\bin\Debug\CashierApplication.exe.config
+C:\Users\Guanio.289257\Source\Repos\CashierApplication1\CashierApplication\bin\Debug\CashierApplication.exe
+C:\Users\Guanio.289257\Source\Repos\CashierApplication1\CashierApplication\bin\Debug\CashierApplication.pdb
+C:\Users\Guanio.289257\Source\Repos\CashierApplication1\CashierApplication\obj\Debug\CashierApplication.exe
+C:\Users\Guanio.289257\Source\Repos\CashierApplication1\CashierApplication\obj\Debug\CashierApplication.pdb
